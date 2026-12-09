@@ -63,3 +63,5 @@ Read its `--help` before choosing resize, alpha threshold and background.
 
 The package is self-contained. Cartridge banking and native AY music may also
 benefit from the library's separate cartridge/audio skills when installed.
+
+For loadable PicoCart ARM acceleration, APC modules, input packets or generated PUSH output, use the independent `ts2068-accelerator-development` skill when available. Its programming-interface reference includes ABI-2 module builds and mailbox ownership; ordinary cartridge/graphics work does not require accelerator hardware.

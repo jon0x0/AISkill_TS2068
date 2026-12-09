@@ -8,6 +8,7 @@ The library includes independent **TS2068 cartridge development**, **TSPico stor
 
 | Need | Entry point |
 |---|---|
+| Add PicoCart ARM acceleration to an existing program or write an APC module | [Accelerator skill](skills/ts2068-accelerator-development/SKILL.md) and [programming interface](skills/ts2068-accelerator-development/references/programming-interface.md) |
 | Add TSPico disk support to cartridge, RAM-resident or BASIC-assisted programs, including direct protocol implementations | [TSPico storage skill](skills/ts2068-tspico-development/SKILL.md) |
 | Use expanded TSPico RAM; distinguish stock MEMDOCK banking from custom Spectrum 128 paging | [Expanded-memory decision guide](skills/ts2068-tspico-development/references/expanded-memory.md) |
 | Drive and inspect TSPico memory controllers through USB MicroPython | [USB memory-controller debugging](skills/ts2068-tspico-development/references/usb-memory-debugging.md) |
@@ -222,3 +223,13 @@ the [audio experience map](TS2068_AUDIO_GUIDE.md) for timing and integration gui
 ## Browser demos
 
 The [TSRun web-demo skill](skills/ts2068-tsrun-web-demo/SKILL.md) records automatic DCK loading with live upstream emulator modules, browser sound and input handling, and GitHub Pages deployment. Start with the [experience map](TS2068_BROWSER_DEMOS.md).
+
+## Add acceleration to your program
+
+Point your AI tool at [the accelerator skill](skills/ts2068-accelerator-development/SKILL.md). It includes the native module and Z80 mailbox interface, plus links to firmware, source and worked examples. Start with:
+
+```text
+Read the ts2068-accelerator-development skill in this repository and its programming-interface reference. Help add PicoCart runtime v2.1 acceleration to my TS2068 program at [project path]. Inspect its memory map and bottlenecks first. Offload [bounded operation] into an ABI-2 APC module, retain the existing Z80 interface, and define the input/output packet format. Reuse the published bridge and tools where appropriate. Preserve safe banking, stack and display access, and keep a working fallback. Validate actual ARM/Z80 execution and report modeled timing separately from hardware results. Deliver source, matching DCK/APC files and build instructions.
+```
+
+Replace the bracketed fields with your project and operation. See the [article and demos](https://jon0x0.github.io/ts2068/accelerator/picocart/) and [readable programming guide](https://jon0x0.github.io/ts2068/accelerator/picocart/programming.html).

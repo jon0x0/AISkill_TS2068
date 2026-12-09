@@ -6,6 +6,7 @@ This directory is the collection point for reusable AI skills related to the Tim
 
 | Skill | Purpose |
 |---|---|
+| [`ts2068-accelerator-development`](ts2068-accelerator-development/SKILL.md) | Loadable ARM modules, ABI-2 APC, Z80 mailbox/input packets, ECM results, PUSH output and pipeline integration. |
 | [`ts2068-cartridge-development`](ts2068-cartridge-development/SKILL.md) | Design, build, inspect, port, and debug TS2068 DOCK cartridges, including banking, HOME-RAM transfers, AROS/LROS, ECM media, DCK/BIN creation, and deterministic Fuse validation. |
 | [`ts2068-tspico-development`](ts2068-tspico-development/SKILL.md) | ROM-independent legacy/modern storage, banked SRAM, CP/M RAMDisk, Oliger DSK/TAP tools, native SD and snapshot workflows. |
 | [`ts2068-graphics-animation`](ts2068-graphics-animation/SKILL.md) | Convert ECM graphics and gradients, reduce palette blocks, build parallax and masked animation, and buffer character redraws. |

@@ -101,3 +101,5 @@ the PicoVideo 4.2 reference in the graphics skill explains F4 filtering and
 the 80-column renderer. Diagnose the display copy separately from CPU memory.
 
 For audio payload conversion or playback scheduling, use `ts2068-audio-development`, based on [speech2ay](https://github.com/jon0x0/speech2ay). For a browser-playable cartridge, use `ts2068-tsrun-web-demo`; its live-module adapter avoids reimplementing TSRun. These are companion workflows, not prerequisites for ordinary cartridge work.
+
+For loadable PicoCart ARM acceleration, APC modules, input packets or generated PUSH output, use the independent `ts2068-accelerator-development` skill when available. Its programming-interface reference includes ABI-2 module builds and mailbox ownership; ordinary cartridge/graphics work does not require accelerator hardware.
