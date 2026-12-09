@@ -39,3 +39,5 @@ Megabank uses FDh selector/FCh data registers and internal processor SRAM. Its c
 - [David Anderson's PicoCart](https://github.com/timex-sinclair-projects/2068PicoCart) and [Megabank](https://github.com/timex-sinclair-projects/TS-2068-Megabank)
 
 The source download includes module builders and validation tests. Terrain Flight and Pattern demonstrate standalone modules; VU-3D demonstrates cached model uploads and an existing Z80 application bridge. Preserve original software and upstream license notices.
+
+For ULA+ palette programming and current PicoVideo display capabilities, use the independent `ts2068-graphics-animation` skill when available. It distinguishes current VGA PicoVideo 4.6 from the future HDMI/APV accelerator concept; enhanced display hardware does not itself implement this native accelerator ABI.

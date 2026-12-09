@@ -1,5 +1,7 @@
 # PicoVideo 4.2: 80-column text and bank-aware display capture
 
+Historical 4.2-specific guidance. Current upstream is 4.6 as checked on 9 December 2026; read [current PicoVideo](picovideo-current.md) first, especially the changed register 41 mode-zero behavior. Old ZIP paths below may have moved to upstream release/history archives.
+
 Use this for an 80-column console, firmware detection, unexpected garbage while
 using DOCK RAM, or palette behavior. PicoVideo is the **display card**, separate
 from the **TSPico** SRAM/SD device. Updating one does not update the other.

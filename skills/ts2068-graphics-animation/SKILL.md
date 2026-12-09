@@ -1,6 +1,6 @@
 ---
 name: ts2068-graphics-animation
-description: Convert TS2068 extended-color artwork, build parallax and buffered animation, optimize retained rendering, and implement PicoVideo 4.2 80-column text with correct banking, palettes and firmware detection.
+description: Convert TS2068 extended-color artwork, build parallax and buffered animation, optimize retained rendering, and program ULA+ palettes and current PicoVideo 4.6 video/text modes with correct banking, detection and restoration; retain older 4.2 compatibility.
 ---
 
 # TS2068 graphics and animation
@@ -11,7 +11,9 @@ Do not replace an existing working renderer merely to match the example map.
 
 - For image conversion, gradient skies, transparency, backgrounds and attribute
   deblocking, read [graphics conversion](references/graphics.md).
-- For PicoVideo 80-column text, version/register detection, banked-write capture,
+- For ULA+ ports, GRB palette encoding, ECM cell limits, highres distinctions and fallback/restoration, read [ULA+ programming](references/ulaplus.md).
+- For current PicoVideo 4.6 detection, mode policy, video/text interfaces, streaming registers and Megabank-aware capture, read [current PicoVideo](references/picovideo-current.md). Recheck upstream for later versions.
+- For historical PicoVideo 4.2 80-column text, version/register detection, banked-write capture,
   palette behavior or upgrade/rollback, read [PicoVideo 4.2](references/picovideo-80-column.md).
 - For scroll phases, independent layer rates, memory packing and wraparound,
   read [parallax generation](references/parallax.md).

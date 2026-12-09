@@ -8,6 +8,7 @@ The library includes independent **TS2068 cartridge development**, **TSPico stor
 
 | Need | Entry point |
 |---|---|
+| Program ULA+ palettes, ECM, or current PicoVideo 4.6 video/text modes | [ULA+ interface](skills/ts2068-graphics-animation/references/ulaplus.md) and [current PicoVideo](skills/ts2068-graphics-animation/references/picovideo-current.md) |
 | Add PicoCart ARM acceleration to an existing program or write an APC module | [Accelerator skill](skills/ts2068-accelerator-development/SKILL.md) and [programming interface](skills/ts2068-accelerator-development/references/programming-interface.md) |
 | Add TSPico disk support to cartridge, RAM-resident or BASIC-assisted programs, including direct protocol implementations | [TSPico storage skill](skills/ts2068-tspico-development/SKILL.md) |
 | Use expanded TSPico RAM; distinguish stock MEMDOCK banking from custom Spectrum 128 paging | [Expanded-memory decision guide](skills/ts2068-tspico-development/references/expanded-memory.md) |
