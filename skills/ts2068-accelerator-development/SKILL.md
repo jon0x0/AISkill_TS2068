@@ -15,7 +15,7 @@ Use the current generic PicoCart runtime v2.1 and native ABI 2 unless the user's
 4. Compile with the published Cortex-M33/Thumb/softfp settings and relocation-preserving linker script. Validate MBN2, wrap as APC, and bind it to the intended DCK. Do not upload ELF/UF2 as module data or rename target extensions to convert packages.
 5. Verify initialized data/BSS, repeated calls, input bounds, request/ack sequencing, exact output, palette/frame matching, restoration and failures. Use actual ARM and Z80 execution where available; desktop previews alone do not establish deployed execution or physical timing. Report hardware tests separately.
 
-## Run the ARM + TS2068 simulator
+## Run the ARM+TS2068 AI in-browser development emulator
 
 Read [the simulator workflow](references/simulator.md) when developing or visually reviewing a module without hardware. The published simulator runs the deployed ARM module/compiler in picoem and the actual generated drawing code in TSRun, with a local browser interface usable by AI tools. The reference also records keyboard mappings, browser controls, parameter ranges and timing readouts; include the applicable controls with a delivered demo. Use it for ECM output, control and transfer validation. Keep host fps, modeled pipeline timing and physical measurements separate. Custom client protocols, full cartridge boot and AY sound require their own tests; the function-level browser harness does not establish those paths. A native desktop preview alone does not exercise ARM execution.
 

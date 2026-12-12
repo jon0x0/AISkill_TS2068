@@ -1,6 +1,6 @@
-# Accelerator simulator workflow
+# ARM+TS2068 AI in-browser development emulator workflow
 
-Download the [simulator and launch guide](https://jon0x0.github.io/ts2068/accelerator/picocart/simulator.html) and extract the simulator ZIP, which includes source, ELF/BIN firmware fixtures, generic Z80 client BIN/SYM and unbound APC examples. Use Linux or WSL, Python 3.9+, Git, Node 18+, Rust 1.88+ and a host C/linker toolchain.
+Download the [ARM+TS2068 AI in-browser development emulator and launch guide](https://jon0x0.github.io/ts2068/accelerator/picocart/simulator.html) and extract the simulator ZIP, which includes source, ELF/BIN firmware fixtures, generic Z80 client BIN/SYM and unbound APC examples. Use Linux or WSL, Python 3.9+, Git, Node 18+, Rust 1.88+ and a host C/linker toolchain.
 
 1. Run `python3 tools/setup_simulator.py` to obtain the pinned picoem and TSRun checkouts and apply the bundled ARM instruction-support patch. Preserve dependency licenses and local changes.
 2. Run `bash tools/build_cycle_runner.sh`, then `python3 emulator/simulator.py --fire` for Fireplace Sim or omit `--fire` for Terrain. On Windows, build in WSL and run the server with `--wsl --node "C:\path\to\node.exe"`.
