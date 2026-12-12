@@ -17,7 +17,7 @@ Use the current generic PicoCart runtime v2.1 and native ABI 2 unless the user's
 
 ## Run the ARM + TS2068 simulator
 
-Read [the simulator workflow](references/simulator.md) when developing or visually reviewing a module without hardware. The published simulator runs the deployed ARM module/compiler in picoem and the actual generated drawing code in TSRun, with a local browser interface usable by AI tools. Use it for ECM output, control and transfer validation. Keep host fps, modeled pipeline timing and physical measurements separate. Custom client protocols, full cartridge boot and AY sound require their own tests; the function-level browser harness does not establish those paths. A native desktop preview alone does not exercise ARM execution.
+Read [the simulator workflow](references/simulator.md) when developing or visually reviewing a module without hardware. The published simulator runs the deployed ARM module/compiler in picoem and the actual generated drawing code in TSRun, with a local browser interface usable by AI tools. The reference also records keyboard mappings, browser controls, parameter ranges and timing readouts; include the applicable controls with a delivered demo. Use it for ECM output, control and transfer validation. Keep host fps, modeled pipeline timing and physical measurements separate. Custom client protocols, full cartridge boot and AY sound require their own tests; the function-level browser harness does not establish those paths. A native desktop preview alone does not exercise ARM execution.
 
 ## Preserve the interface invariants
 
