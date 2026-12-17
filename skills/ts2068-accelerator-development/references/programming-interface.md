@@ -1,5 +1,8 @@
 # Writing PicoCart accelerator modules
 
+This reference describes the legacy v2.1 interface. For the 32 KiB runtime, SYSTEM/MEMORY, storage and optional presentation, read [current firmware and API](current-firmware-api.md). Legacy service-table, command and buffer contracts below remain useful; their 16 KiB limit and absence of allocation/filesystem APIs do not describe the extended runtime.
+
+
 This guide targets the published PicoCart runtime v2.1, native ABI 2 and transport ABI 1. Download the source archive and firmware from the [accelerator demos page](https://jon0x0.github.io/ts2068/accelerator/picocart/). Read the [source/build guide](https://jon0x0.github.io/ts2068/accelerator/picocart/build.html) for toolchain setup. The authoritative interfaces are `firmware/accelerator_v2.h` and `firmware/picocart/coprocessor_cart.c`; the format validator is `firmware/module_v2_format.h`.
 
 **ABI** stands for **Application Binary Interface**. **ABI 2** is version 2 of the binary contract between a compiled ARM module and the firmware: loading, entry calls, input/output buffers and runtime services. It is separate from the firmware release, board hardware version and mailbox transport version. Compared with the earlier ABI 1, it supports self-contained application modules with initialized data and persistent state, without requiring application-specific renderer routines in firmware.
